@@ -13,7 +13,7 @@ Editor de Markdown em tempo real com identidade visual preta, bege e vinho.
 - Tema claro/escuro, modo de foco e interface responsiva.
 - Atalhos Ctrl/Cmd + S e Ctrl/Cmd + N.
 
-## Executar
+## Playground HTML, CSS e JavaScript\nO VinoMD também inclui um ambiente de desenvolvimento web separado: abra `playground.html` para editar HTML, CSS e JavaScript em painéis próprios, executar o projeto em uma prévia ao vivo e exportar os arquivos. Os códigos ficam salvos localmente no navegador.\n\n## Executar
 Abra `index.html` no navegador. Não precisa instalar dependências ou backend. Marked, DOMPurify e fontes externas são carregados por CDN.
 
 ## Estrutura
