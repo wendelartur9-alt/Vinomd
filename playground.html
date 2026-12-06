@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="VinoMD Playground — editor separado de HTML, CSS e JavaScript com pré-visualização ao vivo.">
+<title>VinoMD Playground — HTML, CSS & JavaScript</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="playground.css">
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+<a class="brand" href="index.html"><b>V</b><span>vino<strong>MD</strong><small>PLAYGROUND</small></span></a>
+<div class="top-actions"><a class="back" href="index.html">← Markdown Studio</a><button id="run" class="primary">▶ Executar</button><button id="export">Exportar HTML ↓</button></div>
+</header>
+<section class="intro"><div><small>AMBIENTE DE DESENVOLVIMENTO WEB</small><h1>Construa na prática. <em>Veja acontecer.</em></h1><p>Edite HTML, CSS e JavaScript separadamente e acompanhe o resultado em tempo real.</p></div><div class="mark">⌘</div></section>
+<section class="projectbar"><div><span class="tag">WEB</span><input id="projectName" value="Meu projeto web" maxlength="70" aria-label="Nome do projeto"></div><span id="status">● Salvo neste dispositivo</span></section>
+<nav class="mobile-tabs" aria-label="Selecionar painel"><button class="selected" data-tab="html">HTML</button><button data-tab="css">CSS</button><button data-tab="js">JavaScript</button><button data-tab="preview">Prévia</button></nav>
+<main class="workbench">
+<section class="editors">
+<article class="editor-panel active" data-panel="html"><div class="panel-head"><span><i class="dot orange"></i> HTML <small>index.html</small></span><button data-download="html">↓ Baixar</button></div><textarea id="htmlCode" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código HTML" wrap="off"></textarea></article>
+<article class="editor-panel" data-panel="css"><div class="panel-head"><span><i class="dot blue"></i> CSS <small>style.css</small></span><button data-download="css">↓ Baixar</button></div><textarea id="cssCode" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código CSS" wrap="off"></textarea></article>
+<article class="editor-panel" data-panel="js"><div class="panel-head"><span><i class="dot yellow"></i> JAVASCRIPT <small>script.js</small></span><button data-download="js">↓ Baixar</button></div><textarea id="jsCode" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código JavaScript" wrap="off"></textarea></article>
+</section>
+<section class="preview-panel" data-panel="preview"><div class="panel-head"><span><i class="dot green"></i> PRÉ-VISUALIZAÇÃO <small>LIVE PREVIEW</small></span><button id="refresh">↻ Atualizar</button></div><iframe id="preview" title="Pré-visualização do projeto" sandbox="allow-scripts"></iframe></section>
+</main>
+<footer class="foot"><span><b>VinoMD Playground</b> · HTML + CSS + JavaScript</span><span>Salvamento automático · Ctrl + Enter para executar</span></footer>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="playground.js"></script>
+</body></html>
